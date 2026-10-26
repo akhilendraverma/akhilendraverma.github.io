@@ -1,12 +1,13 @@
-   [
-     {
-       "relation": ["delegate_permission/common.handle_all_urls"],
-       "target": {
-         "namespace": "android_app",
-         "package_name": "com.akhilendraverma.kutumbkundali",
-         "sha256_cert_fingerprints": [
-           "REPLACE_WITH_SHA256_FROM_PLAY_CONSOLE_APP_SIGNING"
-         ]
-       }
-     }
-   ]
+ [
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.akhilendraverma.twa",
+      "sha256_cert_fingerprints": [
+        "83:07:09:D8:51:5B:9D:CC:65:ED:70:B1:77:DF:6C:3A:82:48:2E:13:08:E9:EB:96:C3:0C:E4:30:C9:7F:1F:96",
+        "EF:C0:DD:74:F1:29:ED:99:14:05:E0:EC:F6:E1:44:27:55:00:7D:A3:6F:F0:CA:A8:A6:46:22:9C:A8:B7:8D:84"
+      ]
+    }
+  }
+]
