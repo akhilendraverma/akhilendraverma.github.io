@@ -1,12 +1,26 @@
- [
+[
   {
-    "relation": ["delegate_permission/common.handle_all_urls"],
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
     "target": {
       "namespace": "android_app",
       "package_name": "io.github.akhilendraverma.twa",
       "sha256_cert_fingerprints": [
         "83:07:09:D8:51:5B:9D:CC:65:ED:70:B1:77:DF:6C:3A:82:48:2E:13:08:E9:EB:96:C3:0C:E4:30:C9:7F:1F:96",
         "EF:C0:DD:74:F1:29:ED:99:14:05:E0:EC:F6:E1:44:27:55:00:7D:A3:6F:F0:CA:A8:A6:46:22:9C:A8:B7:8D:84"
+      ]
+    }
+  },
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.akhilendraverma.ardteistprep",
+      "sha256_cert_fingerprints": [
+        "74:47:BF:14:E3:33:47:04:3A:29:76:87:53:43:52:A7:2F:32:01:99:F5:14:22:64:DB:41:D7:F8:98:0C:25:F2"
       ]
     }
   }
